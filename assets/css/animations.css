@@ -1,0 +1,195 @@
+/**
+ * Link Page - Keyframe Animations & Micro-Interactions
+ */
+
+@keyframes pulse-dot {
+  0% { transform: scale(1); opacity: 1; box-shadow: 0 0 8px #34d399; }
+  50% { transform: scale(1.3); opacity: 0.7; box-shadow: 0 0 16px #34d399; }
+  100% { transform: scale(1); opacity: 1; box-shadow: 0 0 8px #34d399; }
+}
+
+@keyframes skeleton-loading {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slide-in-up {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slide-in-right {
+  from { opacity: 0; transform: translateX(30px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes scale-up {
+  from { opacity: 0; transform: scale(0.92); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes ripple-effect {
+  to {
+    transform: scale(4);
+    opacity: 0;
+  }
+}
+
+@keyframes fade-out {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
+
+@keyframes scale-down {
+  from { opacity: 1; transform: scale(1); }
+  to { opacity: 0; transform: scale(0.92); }
+}
+
+.modal-closing {
+  animation: fade-out 0.22s cubic-bezier(0.16, 1, 0.3, 1) forwards !important;
+}
+
+.modal-closing .modal-card {
+  animation: scale-down 0.22s cubic-bezier(0.16, 1, 0.3, 1) forwards !important;
+}
+
+.toast-hiding {
+  animation: fade-out 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards !important;
+}
+
+.animate-fade-in {
+  animation: fade-in 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-slide-up {
+  animation: slide-in-up 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-scale-up {
+  animation: scale-up 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-slide-in {
+  animation: slide-in-right 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Stagger delay classes for links list */
+.stagger-1 { animation-delay: 0.05s; }
+.stagger-2 { animation-delay: 0.10s; }
+.stagger-3 { animation-delay: 0.15s; }
+.stagger-4 { animation-delay: 0.20s; }
+.stagger-5 { animation-delay: 0.25s; }
+.stagger-6 { animation-delay: 0.30s; }
+.stagger-7 { animation-delay: 0.35s; }
+
+/* Keyframe Animations for Visual Effects */
+@keyframes orbFloat1 {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(40px, -30px) scale(1.15); }
+}
+
+@keyframes orbFloat2 {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(-35px, 25px) scale(1.2); }
+}
+
+@keyframes orbFloat3 {
+  0%, 100% { transform: translate(0, 0) scale(1); opacity: 0.4; }
+  50% { transform: translate(25px, 35px) scale(0.85); opacity: 0.7; }
+}
+
+@keyframes avatarAura {
+  0%, 100% {
+    box-shadow: 0 0 20px rgba(255, 218, 218, 0.6), 0 0 36px rgba(244, 114, 182, 0.35);
+  }
+  50% {
+    box-shadow: 0 0 32px #FFDADA, 0 0 52px rgba(255, 218, 218, 0.9);
+  }
+}
+
+/* Calm luminous pink pulse with #FFDADA for buttons & visual elements */
+@keyframes calmPinkPulse {
+  0%, 100% {
+    box-shadow: 0 4px 14px rgba(225, 29, 72, 0.05), 0 0 12px rgba(255, 218, 218, 0.5);
+    border-color: #FFDADA;
+  }
+  50% {
+    box-shadow: 0 6px 20px rgba(225, 29, 72, 0.1), 0 0 24px rgba(255, 218, 218, 0.9);
+    border-color: #f472b6;
+  }
+}
+
+@keyframes featuredPinkPulse {
+  0%, 100% {
+    box-shadow: 0 6px 18px rgba(225, 29, 72, 0.08), 0 0 16px rgba(255, 218, 218, 0.7);
+    border-color: #f472b6;
+  }
+  50% {
+    box-shadow: 0 8px 24px rgba(225, 29, 72, 0.14), 0 0 28px rgba(255, 218, 218, 1);
+    border-color: #e11d48;
+  }
+}
+
+/* Ambient Background Orbs */
+.ambient-orb {
+  position: fixed;
+  border-radius: 50%;
+  filter: blur(85px);
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.55;
+  transition: all 0.5s ease;
+}
+
+.ambient-orb-1 {
+  top: -100px;
+  right: -80px;
+  width: 380px;
+  height: 380px;
+  background: radial-gradient(circle, rgba(255, 218, 218, 0.7) 0%, rgba(244, 114, 182, 0.25) 60%, transparent 100%);
+  animation: orbFloat1 12s ease-in-out infinite;
+}
+
+.ambient-orb-2 {
+  bottom: -100px;
+  left: -80px;
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, rgba(255, 218, 218, 0.65) 0%, rgba(251, 140, 180, 0.2) 60%, transparent 100%);
+  animation: orbFloat2 15s ease-in-out infinite;
+}
+
+.ambient-orb-3 {
+  top: 40%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 450px;
+  height: 450px;
+  background: radial-gradient(circle, rgba(255, 218, 218, 0.6) 0%, rgba(244, 114, 182, 0.18) 70%, transparent 100%);
+  animation: orbFloat3 18s ease-in-out infinite;
+}
+
+[data-theme="dark"] .ambient-orb {
+  opacity: 0.6;
+  filter: blur(90px);
+}
+
+/* Interactive Ripple Effect on Click */
+.has-ripple {
+  position: relative;
+  overflow: hidden;
+}
+
+.ripple-circle {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.35);
+  transform: scale(0);
+  animation: ripple-effect 0.6s linear;
+  pointer-events: none;
+}
